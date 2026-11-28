@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">WallCraft</string>
+    <string name="channel_updates_name">Wallpaper updates</string>
+    <string name="channel_updates_description">Alerts when new wallpapers are added to the gallery</string>
+</resources>
